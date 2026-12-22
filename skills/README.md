@@ -56,10 +56,20 @@ npx skills add anthropics/skills --skill pdf -g -y
 # curl -LsSf https://hf.co/cli/install.sh | bash -s
 hf skills add
 
+# Desktop
+# npm install -g agent-desktop
+# or: brew install agent-desktop
+npx skills add vercel-labs/agent-desktop --skill agent-desktop -g -y
+
 # Roblox
 # https://github.com/MSayib/roblox-dev-skill
-# https://github.com/brockmartin/roblox-game-skill
 ```
+
+Skill discovery: [skills.sh](https://skills.sh/) and [SkillsMP](https://skillsmp.com/). SkillsMP is an uncurated index of public `SKILL.md` files (plus Skills over MCP). Inspect the source and scan with [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) before install.
+
+Design files: official [Figma MCP Server](https://developers.figma.com/docs/figma-mcp-server/) and [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide). Read-only fallback: [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) (Framelink).
+
+3D: [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) — Blender addon + `uvx mcp-for-blender`.
 
 ## Suggested defaults (from catalog root README)
 
@@ -67,6 +77,9 @@ hf skills add
 2. UI → anti-slop **+** hallmark **+** emil-design-eng **+** make-interfaces **+** ibelick a11y **+** ui-ux-pro-max **+** frontend-design **+** modern-web-guidance (shadcn only if the project uses it; vercel-react-best-practices on React/Next)
 3. FastAPI → official `fastapi` skill
 4. Browser → playwright-cli / agent-browser / webapp-testing
-5. Documents → docx + pdf (+ PaddleOCR / OfficeCLI from the root catalog)
-6. Roblox → roblox-dev-skill + roblox-game
-7. Hugging Face Hub → hf-cli
+5. Desktop → agent-desktop (cross-platform); Windows-MCP on Windows
+6. Documents → docx + pdf (+ PaddleOCR / OfficeCLI from the root catalog)
+7. Roblox → roblox-dev-skill
+8. Hugging Face Hub → hf-cli
+9. Design files → official Figma MCP; Framelink if a paid Full seat is unavailable
+10. 3D → Blender MCP (`ahujasid/mcp-for-blender`)
