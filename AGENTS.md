@@ -26,12 +26,14 @@ Updated: 2026-12-22
 - backend FastAPI: fastapi skill + Context7
 - tokens: headroom + rtk
 - graphs: code-review-graph / codebase-memory-mcp
-- skills packs: anthropics/skills + vercel-labs/agent-skills + mattpocock/skills + addyosmani/agent-skills + spec-kit ; discover: awesome-agent-skills
+- skills packs: anthropics/skills + vercel-labs/agent-skills + mattpocock/skills + addyosmani/agent-skills + spec-kit ; discover: skills.sh / SkillsMP / VoltAgent/claude-code-skills ; scan unknown skills with SkillSpector
 - browser: agent-browser / playwright-cli / webapp-testing ; camofox if anti-bot
+- desktop: agent-desktop ; Windows-MCP on Windows
 - documents: PaddleOCR + OfficeCLI + docx + pdf
+- design files: official Figma MCP ; Framelink read-only fallback
+- 3D: mcp-for-blender
 - Unity: UnityMCP
-- Roblox: roblox-dev-skill + roblox-game
-- Windows desktop: Windows-MCP
+- Roblox: roblox-dev-skill
 - HF / ML Hub: hf-cli
 
 ## UI / design
@@ -42,13 +44,15 @@ Updated: 2026-12-22
 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill` | Palettes, styles, UX guidelines, stack-specific UI. |
 | https://github.com/shadcn-ui/ui | shadcn | `npx skills add shadcn/ui` | Project uses shadcn/ui, registries, presets, or `components.json`. |
 | https://github.com/anthropics/skills | frontend-design | `npx skills add anthropics/skills --skill frontend-design` | New UI or visual reshape; avoid templated defaults. |
-| https://github.com/vercel-labs/agent-skills | vercel-react-best-practices | `npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices` | React / Next.js performance, data fetching, bundles. |
-| https://github.com/GoogleChrome/modern-web-guidance | modern-web-guidance | `npx modern-web-guidance@latest install` | HTML/CSS/client JS. Search guides before writing web UI. |
+| https://github.com/vercel-labs/agent-skills | vercel-react-best-practices (+ official Vercel pack) | `npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices` ; full pack: `npx skills add vercel-labs/agent-skills` | React / Next.js performance, data fetching, bundles. |
+| https://github.com/GoogleChrome/modern-web-guidance | modern-web-guidance | `npx modern-web-guidance@latest install` or `npx skills add GoogleChrome/modern-web-guidance` | HTML/CSS/client JS. Search guides before writing web UI. |
 | https://github.com/Nutlope/hallmark | hallmark | `npx skills add nutlope/hallmark` | Anti-template web design gates. |
 | https://github.com/emilkowalski/skills | emil-design-eng | `npx skills add emilkowalski/skills` | Design-eng craft and animation decisions. |
 | https://github.com/jakubkrehel/make-interfaces-feel-better | make-interfaces-feel-better | `npx skills add jakubkrehel/make-interfaces-feel-better` | Micro-polish: radii, hit areas, type, icons. |
 | https://github.com/ibelick/ui-skills | ui-skills | `npx skills add ibelick/ui-skills` | Accessibility and baseline UI. |
 | https://github.com/marvkr/better-design | better-design MCP | `npx skills add marvkr/better-design --skill better-design` + `npx better-design` | Real design-system tokens/components + WCAG review. |
+| https://developers.figma.com/docs/figma-mcp-server/ | official Figma MCP | remote MCP `https://mcp.figma.com/mcp` ; skills/guide: https://github.com/figma/mcp-server-guide | Design context; write to Figma Design, FigJam, and Slides. |
+| https://github.com/GLips/Figma-Context-MCP | Framelink Figma MCP | Figma API token ; `npx -y figma-developer-mcp --stdio` | Read-only fallback without a paid Full seat. |
 
 ## Backend / API
 
@@ -63,23 +67,24 @@ Updated: 2026-12-22
 | https://github.com/upstash/context7 | Context7 MCP / ctx7 | `npx ctx7 setup` | #1. Current version-specific library docs and examples. |
 | https://github.com/anthropics/skills | mcp-builder | `npx skills add anthropics/skills --skill mcp-builder` | Building MCP servers (FastMCP or TS SDK). |
 | https://github.com/anthropics/skills | official skill pack | `npx skills add anthropics/skills` | Cross-project Anthropic skills. |
-| https://github.com/vercel-labs/agent-skills | Vercel skill pack | `npx skills add vercel-labs/agent-skills` | Official Vercel agent skills. |
 | https://github.com/github/spec-kit | spec-kit | see repo | Spec → Plan → Tasks → Implement. |
 | https://github.com/rtk-ai/rtk | rtk | see repo | Compress shell output; save tokens. |
 | https://github.com/headroomlabs-ai/headroom | headroom | see repo | Compress logs/files/RAG before the model. |
-| https://github.com/mattpocock/skills | engineering skills | `npx skills@latest add mattpocock/skills` | Bugs, reviews, requirements. |
+| https://github.com/mattpocock/skills | engineering skills | `npx skills add mattpocock/skills` | Bugs, reviews, requirements. |
 | https://github.com/addyosmani/agent-skills | agent-skills | see repo | Specs through release. |
 | https://github.com/tirth8205/code-review-graph | code graph + MCP | see repo | Local Tree-sitter graph; fewer full-repo rereads. |
 | https://github.com/DeusData/codebase-memory-mcp | codebase memory MCP | see repo | Local knowledge graph, 100+ languages. |
 | https://github.com/stablyai/orca | orca | see repo | Parallel CLI agents, worktrees. |
 | https://github.com/openai/codex | Codex CLI | see repo | OpenAI terminal coding agent. |
-| https://github.com/badlogic/pi-mono | pi | see repo | Light agent harness. |
+| https://github.com/earendil-works/pi | pi | see repo | Light agent harness. |
 | https://github.com/withastro/flue | flue | see repo | TypeScript agent framework. |
 | https://github.com/Shubhamsaboo/awesome-llm-apps | cookbook | n/a | Runnable agent/RAG examples; not a dependency. |
 | https://github.com/kenn-io/agentsview | agentsview | see repo | Local Claude Code / Codex session + token viewer. |
 | https://github.com/moorcheh-ai/memanto | memanto | see repo | Agent memory: keep/conflict/expire/share. |
 | https://github.com/millionco/react-doctor | react-doctor | `npx react-doctor@latest` | React security/perf/architecture scan. |
-| https://github.com/VoltAgent/awesome-agent-skills | index | n/a | Discover skills; not a dependency. |
+| https://github.com/VoltAgent/claude-code-skills | index | n/a | Discover skills; not a dependency. |
+| https://skills.sh/ | skills directory | `npx skills add <owner/repo>` | Open agent skills marketplace / leaderboard. |
+| https://skillsmp.com/ | SkillsMP index | n/a | Large uncurated search index of public SKILL.md files + Skills over MCP. Inspect source and scan with SkillSpector before install. |
 | https://github.com/google-labs-code/stitch-skills | stitch-skills | see repo | Google Stitch design/code MCP loop. |
 | https://github.com/conorbronsdon/agent-skills | session skills | see repo | Session memory, multi-session reconcile, PR review. |
 
@@ -119,7 +124,6 @@ Legal use only. Respect ToS and copyright.
 |------|----------------|---------|-------------|
 | https://github.com/huggingface/skills | hf-cli | `curl -LsSf https://hf.co/cli/install.sh \| bash -s` then `hf skills add` | Hugging Face Hub: models, datasets, Spaces, buckets, jobs. Use `hf`, not `huggingface-cli`. |
 | https://github.com/Open-LLM-VTuber/Open-LLM-VTuber | Open-LLM-VTuber | see repo | Offline VTuber companion architecture. |
-| https://github.com/p-e-w/heretic | heretic | see repo | Local LLM abliteration; own model + accepted risk. |
 | https://github.com/LMCache/LMCache | LMCache | see repo | KV-cache reuse for inference. |
 
 ## OCR / documents
@@ -144,6 +148,7 @@ Legal use only. Respect ToS and copyright.
 
 | repo | skills/tools | install | when to use |
 |------|----------------|---------|-------------|
+| https://github.com/vercel-labs/agent-desktop | agent-desktop | `npm install -g agent-desktop` or `brew install agent-desktop` ; skill: `npx skills add vercel-labs/agent-desktop --skill agent-desktop` | Cross-platform desktop apps via accessibility tree and refs. Complements agent-browser at OS level. |
 | https://github.com/Sac-Y/Jev-cu | Jev-cu | see repo | Codex CUA from AX text. Not Windows-MCP. |
 | https://github.com/CursorTouch/Windows-MCP | Windows-MCP | `uvx windows-mcp serve` | Default Windows desktop MCP. |
 | https://github.com/sandraschi/windows-computer-use-mcp | windows-computer-use-mcp | see repo | Heavy reference stack; not default. |
@@ -155,7 +160,12 @@ Legal use only. Respect ToS and copyright.
 |------|----------------|---------|-------------|
 | https://github.com/isuzu-shiranui/UnityMCP | UnityMCP | see repo | Agent ↔ Unity Editor. |
 | https://github.com/MSayib/roblox-dev-skill | roblox-dev-skill | see repo install scripts | Roblox/Luau/Studio tasks. Knowledge skill; enable Studio MCP separately. |
-| https://github.com/brockmartin/roblox-game-skill | roblox-game | see repo | Full-lifecycle Roblox game work. |
+
+## 3D / Creative MCP
+
+| repo | skills/tools | install | when to use |
+|------|----------------|---------|-------------|
+| https://github.com/ahujasid/mcp-for-blender | Blender MCP | Blender addon + `uvx mcp-for-blender` | Blender 3.0+: scene control and Poly Haven / Sketchfab / Hyper3D / Hunyuan3D assets. |
 
 ## Security
 
@@ -173,5 +183,5 @@ Own systems only.
 |------|----------------|---------|-------------|
 | https://github.com/HKUDS/Vibe-Trading | Vibe-Trading | see repo | Trading/backtest niche; verify before real money. |
 | https://github.com/HKUDS/DeepTutor | DeepTutor | see repo | Tutor over materials. |
-| https://github.com/calesthio/OpenMontage | OpenMontage | see repo | Agent video pipelines. |
+| https://github.com/OpenMontageInc/OpenMontage | OpenMontage | see repo | Agent video pipelines. |
 | https://github.com/Suwayomi/Suwayomi-Server | Suwayomi | see repo | Self-hosted manga; rights required. |
