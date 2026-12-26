@@ -2,7 +2,7 @@
 
 Fetch: https://raw.githubusercontent.com/ebluffy/agent-tool-catalog/main/AGENTS.md
 Human README: https://github.com/ebluffy/agent-tool-catalog/blob/main/README.md
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 ## Usage
 
@@ -41,6 +41,7 @@ Updated: 2026-12-22
 | repo | skills/tools | install | when to use |
 |------|----------------|---------|-------------|
 | https://github.com/miqdadbadjuber/anti-slop | antislop, antislop-ui, antislop-code, antislop-copywriting, antislop-human, antislop-layoutmobile | `npx skills add miqdadbadjuber/anti-slop` or `npx antislop-ai` | Filter generic UI, filler copy, AI-shaped code. Pair with craft skills; not a style guide. |
+| https://github.com/mocasus/unprompted | unprompted, unprompted-ui, unprompted-direction, unprompted-copywriting, unprompted-a11y, unprompted-mobile, unprompted-code, unprompted-telegram; built-in MCP | `npx skills add mocasus/unprompted` or `npx unprompted-ai` | Alternative to anti-slop (grew out of it). 67 checks, partial autofix, WCAG 2.2 contrast, 7 archetypes exported to Tailwind v4 / shadcn, built-in MCP. Not part of the default UI stack. |
 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill` | Palettes, styles, UX guidelines, stack-specific UI. |
 | https://github.com/shadcn-ui/ui | shadcn | `npx skills add shadcn/ui` | Project uses shadcn/ui, registries, presets, or `components.json`. |
 | https://github.com/anthropics/skills | frontend-design | `npx skills add anthropics/skills --skill frontend-design` | New UI or visual reshape; avoid templated defaults. |

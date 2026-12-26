@@ -36,6 +36,8 @@ Anti-slop sub-skills: `antislop`, `antislop-ui`, `antislop-code`, `antislop-copy
 
 Do not treat antislop as the only design skill — it is a filter; craft comes from the rest of the stack.
 
+Alternative to anti-slop (grew out of it), not part of the default stack: [mocasus/unprompted](https://github.com/mocasus/unprompted) — 67 checks, partial autofix, WCAG 2.2 contrast check, 7 archetypes exported to Tailwind v4 / shadcn, built-in MCP server. `npx skills add mocasus/unprompted -g -y` or `npx unprompted-ai`.
+
 ## Other active skills (install)
 
 ```bash
