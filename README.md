@@ -18,7 +18,7 @@ Humans can keep reading this README. Agents should fetch `AGENTS.md` (raw, terse
 
 **Humans:** one row = date | URL | one-line why. No secrets, no private project names.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-26
 
 ---
 
@@ -75,6 +75,7 @@ Install notes for the UI stack: [`skills/README.md`](skills/README.md).
 | 2026-12-22 | https://developers.figma.com/docs/figma-mcp-server/ | Official Figma MCP Server: design context for agents; can write to Figma Design, FigJam, and Slides. Guide/skills: https://github.com/figma/mcp-server-guide. Remote MCP `https://mcp.figma.com/mcp`. |
 | 2026-12-22 | https://github.com/GLips/Figma-Context-MCP | Framelink: read-only Figma layout MCP via API token. Fallback when the official server needs a paid Full seat. |
 | 2026-12-22 | https://github.com/GoogleChrome/modern-web-guidance | Skill `modern-web-guidance`: current HTML/CSS/client JS patterns. Use first on web UI work. `npx modern-web-guidance@latest install` or `npx skills add GoogleChrome/modern-web-guidance`. |
+| 2026-12-26 | https://github.com/mocasus/unprompted | Alternative to `anti-slop` (grew out of it): 67-check Direction Protocol, partial autofix, WCAG 2.2 contrast check, 7 archetypes exported to Tailwind v4 / shadcn, built-in MCP server. `npx skills add mocasus/unprompted` or `npx unprompted-ai`. |
 
 ## Backend / API
 
